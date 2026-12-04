@@ -9,18 +9,6 @@ import java.util.Scanner;
         private String language;
 
         private static final Scanner SC = new Scanner(System.in);
-        public  static recordstudent.Student[] students;
-
-        static {
-            students = new recordstudent.Student[]{
-                    new recordstudent.Student("Иванов", true, "техникум", "французский"),
-                    new recordstudent.Student("Петров", false, "школа", "английский"),
-                    new recordstudent.Student("Сидорова", true, "техникум", "французский"),
-                    new recordstudent.Student("Алексеев", true, "колледж", "немецкий"),
-                    new recordstudent.Student("Кузнецова", false, "техникум", "английский"),
-                    new recordstudent.Student("Белов", true, "школа", "французский")
-            };
-        }
 
         public Student(String surname, boolean needDorm,
                        String school, String language) {
