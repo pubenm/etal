@@ -9,7 +9,7 @@ import java.util.Scanner;
         private String language;
 
         private static final Scanner SC = new Scanner(System.in);
-        private static recordstudent.Student[] students;
+        public  static recordstudent.Student[] students;
 
         static {
             students = new recordstudent.Student[]{
@@ -134,13 +134,6 @@ import java.util.Scanner;
                 System.out.println("Студент " + (i + 1) + " =>");
                 students[i] = new recordstudent.Student();
             }
-        }
-
-        // распечатка массива
-        public static void printStudents() {
-            System.out.println("\nСтуденты первого курса:");
-            for (recordstudent.Student s : students)
-                System.out.println(s);
         }
 
 

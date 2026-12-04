@@ -14,7 +14,7 @@ public class Main {
             int c = Student.readInt();
             switch (c) {
                 case 1: Student.fillStudents(); break;
-                case 2: Student.printStudents(); break;
+                case 2: StudentService.printStudents(); break;
                 case 3: Student.printDormCount(); break;
                 case 4: Student.printFrenchFromTechnikum(); break;
                 case 5: Student.sortBySurname(); break;
