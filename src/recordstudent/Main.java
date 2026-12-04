@@ -17,7 +17,7 @@ public class Main {
                 case 2: Student.printStudents(); break;
                 case 3: Student.printDormCount(); break;
                 case 4: Student.printFrenchFromTechnikum(); break;
-//                case 5: Student.sortBySurname(); break;
+                case 5: Student.sortBySurname(); break;
                 case 6: break cycle;
                 default: System.out.println("Нет такого пункта меню");
             }
