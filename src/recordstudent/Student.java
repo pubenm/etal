@@ -3,18 +3,16 @@ package recordstudent;
 import java.util.Scanner;
 
     public class Student {
-        // поля класса
-        private String surname;   // фамилия
-        private boolean needDorm; // нуждается ли в общежитии
-        private String school;    // что окончил (школа, техникум, колледж...)
-        private String language;  // какой язык изучал
+        private String surname;
+        private boolean needDorm;
+        private String school;
+        private String language;
 
         private static final Scanner SC = new Scanner(System.in);
         private static recordstudent.Student[] students;
 
-        // статический блок: начальная инициализация массива
         static {
-            students = new recordstudent.Student[] {
+            students = new recordstudent.Student[]{
                     new recordstudent.Student("Иванов", true, "техникум", "французский"),
                     new recordstudent.Student("Петров", false, "школа", "английский"),
                     new recordstudent.Student("Сидорова", true, "техникум", "французский"),
@@ -24,7 +22,6 @@ import java.util.Scanner;
             };
         }
 
-        // конструктор с параметрами
         public Student(String surname, boolean needDorm,
                        String school, String language) {
             this.setSurname(surname);
@@ -33,7 +30,6 @@ import java.util.Scanner;
             this.setLanguage(language);
         }
 
-        // конструктор с вводом данных с клавиатуры
         public Student() {
             do {
                 System.out.print("Фамилия : ");
@@ -147,7 +143,7 @@ import java.util.Scanner;
                 System.out.println(s);
         }
 
-        // a) сколько человек нуждаются в общежитии
+
         public static void printDormCount() {
             int count = 0;
             for (recordstudent.Student s : students)
@@ -155,36 +151,35 @@ import java.util.Scanner;
                     count++;
             System.out.println("\nВ общежитии нуждаются: " + count + " чел.");
         }
-
-        // b) студенты, изучавшие французский язык в техникуме
-        public static void printFrenchFromTechnikum() {
-            System.out.println("\nИзучали французский язык в техникуме:");
-            boolean found = false;
-            for (recordstudent.Student s : students) {
-                if (s.getSchool().equalsIgnoreCase("техникум")
-                        && s.getLanguage().equalsIgnoreCase("французский")) {
-                    System.out.println(s);
-                    found = true;
-                }
-            }
-            if (!found)
-                System.out.println("\tТаких студентов нет");
-        }
-
-        // c) сортировка по фамилиям (пузырьком)
-        public static void sortBySurname() {
-            for (int i = 0; i < students.length - 1; i++)
-                for (int j = 0; j < students.length - 1 - i; j++)
-                    if (students[j].getSurname().compareToIgnoreCase(
-                            students[j + 1].getSurname()) > 0) {
-                        recordstudent.Student tmp = students[j];
-                        students[j] = students[j + 1];
-                        students[j + 1] = tmp;
-                    }
-            System.out.println("\nСписок, упорядоченный по фамилиям:");
-            for (recordstudent.Student s : students)
-                System.out.println(s);
-        }
     }
+
+//        public static void printFrenchFromTechnikum() {
+//            System.out.println("\nИзучали французский язык в техникуме:");
+//            boolean found = false;
+//            for (recordstudent.Student s : students) {
+//                if (s.getSchool().equalsIgnoreCase("техникум")
+//                        && s.getLanguage().equalsIgnoreCase("французский")) {
+//                    System.out.println(s);
+//                    found = true;
+//                }
+//            }
+//            if (!found)
+//                System.out.println("\tТаких студентов нет");
+//        }
+
+//        public static void sortBySurname() {
+//            for (int i = 0; i < students.length - 1; i++)
+//                for (int j = 0; j < students.length - 1 - i; j++)
+//                    if (students[j].getSurname().compareToIgnoreCase(
+//                            students[j + 1].getSurname()) > 0) {
+//                        recordstudent.Student tmp = students[j];
+//                        students[j] = students[j + 1];
+//                        students[j + 1] = tmp;
+//                    }
+//            System.out.println("\nСписок, упорядоченный по фамилиям:");
+//            for (recordstudent.Student s : students)
+//                System.out.println(s);
+//        }
+//    }
 
 
