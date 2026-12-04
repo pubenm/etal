@@ -14,7 +14,6 @@ public class StudentService {
         };
     }
 
-    // распечатка массива
     public static void printStudents() {
         System.out.println("\nСтуденты первого курса:");
         for (Student s : students)
@@ -57,7 +56,6 @@ public class StudentService {
             System.out.println(s);
     }
 
-    // заполнение массива
     public static void fillStudents() {
         int n;
         do {
@@ -69,5 +67,24 @@ public class StudentService {
             System.out.println("Студент " + (i + 1) + " =>");
             students[i] = new Student();
         }
+    }
+    public static boolean removeBySurname(String surname) {
+        for (int i = 0; i < students.length; i++) {
+            if (students[i].getSurname().equalsIgnoreCase(surname)) {
+                Student[] newStudents = new Student[students.length - 1];
+
+                for (int j = 0, k = 0; j < students.length; j++) {
+                    if (j != i) newStudents[k++] = students[j];
+                }
+
+                students = newStudents;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public static int count() {
+        return students.length;
     }
 }
