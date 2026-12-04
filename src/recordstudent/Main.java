@@ -15,7 +15,7 @@ public class Main {
             switch (c) {
                 case 1: Student.fillStudents(); break;
                 case 2: StudentService.printStudents(); break;
-                case 3: Student.printDormCount(); break;
+                case 3: StudentService.printDormCount(); break;
                 case 4: Student.printFrenchFromTechnikum(); break;
                 case 5: Student.sortBySurname(); break;
                 case 6: break cycle;

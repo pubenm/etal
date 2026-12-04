@@ -137,15 +137,6 @@ import java.util.Scanner;
         }
 
 
-        public static void printDormCount() {
-            int count = 0;
-            for (recordstudent.Student s : students)
-                if (s.isNeedDorm())
-                    count++;
-            System.out.println("\nВ общежитии нуждаются: " + count + " чел.");
-        }
-
-
         public static void printFrenchFromTechnikum() {
             System.out.println("\nИзучали французский язык в техникуме:");
             boolean found = false;

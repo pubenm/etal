@@ -7,4 +7,12 @@ public class StudentService {
         for (Student s : Student.students)
             System.out.println(s);
     }
+
+    public static void printDormCount() {
+        int count = 0;
+        for (Student s : Student.students)
+            if (s.isNeedDorm())
+                count++;
+        System.out.println("\nВ общежитии нуждаются: " + count + " чел.");
+    }
 }
