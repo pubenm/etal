@@ -122,20 +122,6 @@ import java.util.Scanner;
             }
         }
 
-        // заполнение массива
-        public static void fillStudents() {
-            int n;
-            do {
-                System.out.print("Введите количество студентов : ");
-                n = readInt();
-            } while (n <= 0);
-            students = new recordstudent.Student[n];
-            for (int i = 0; i < n; i++) {
-                System.out.println("Студент " + (i + 1) + " =>");
-                students[i] = new recordstudent.Student();
-            }
-        }
-
 
     }
 

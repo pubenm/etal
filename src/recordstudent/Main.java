@@ -13,7 +13,7 @@ public class Main {
             System.out.print("Выберите пункт меню (1..6) : ");
             int c = Student.readInt();
             switch (c) {
-                case 1: Student.fillStudents(); break;
+                case 1: StudentService.fillStudents(); break;
                 case 2: StudentService.printStudents(); break;
                 case 3: StudentService.printDormCount(); break;
                 case 4: StudentService.printFrenchFromTechnikum(); break;

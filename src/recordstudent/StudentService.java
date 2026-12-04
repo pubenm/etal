@@ -43,4 +43,18 @@ public class StudentService {
         for (Student s : Student.students)
             System.out.println(s);
     }
+
+    // заполнение массива
+    public static void fillStudents() {
+        int n;
+        do {
+            System.out.print("Введите количество студентов : ");
+            n = Student.readInt();
+        } while (n <= 0);
+        Student.students = new Student[n];
+        for (int i = 0; i < n; i++) {
+            System.out.println("Студент " + (i + 1) + " =>");
+            Student.students[i] = new Student();
+        }
+    }
 }
