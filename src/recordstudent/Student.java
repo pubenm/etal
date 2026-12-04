@@ -151,21 +151,22 @@ import java.util.Scanner;
                     count++;
             System.out.println("\nВ общежитии нуждаются: " + count + " чел.");
         }
-    }
 
-//        public static void printFrenchFromTechnikum() {
-//            System.out.println("\nИзучали французский язык в техникуме:");
-//            boolean found = false;
-//            for (recordstudent.Student s : students) {
-//                if (s.getSchool().equalsIgnoreCase("техникум")
-//                        && s.getLanguage().equalsIgnoreCase("французский")) {
-//                    System.out.println(s);
-//                    found = true;
-//                }
-//            }
-//            if (!found)
-//                System.out.println("\tТаких студентов нет");
-//        }
+
+        public static void printFrenchFromTechnikum() {
+            System.out.println("\nИзучали французский язык в техникуме:");
+            boolean found = false;
+            for (recordstudent.Student s : students) {
+                if (s.getSchool().equalsIgnoreCase("техникум")
+                        && s.getLanguage().equalsIgnoreCase("французский")) {
+                    System.out.println(s);
+                    found = true;
+                }
+            }
+            if (!found)
+                System.out.println("\tТаких студентов нет");
+        }
+    }
 
 //        public static void sortBySurname() {
 //            for (int i = 0; i < students.length - 1; i++)
