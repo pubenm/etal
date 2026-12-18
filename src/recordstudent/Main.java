@@ -13,6 +13,7 @@ public class Main {
             System.out.print("Выберите пункт меню (1..6) : ");
             int c = Student.readInt();
             switch (c) {
+                //изменение со второго компьютера
                 case 1: StudentService.fillStudents(); break;
                 case 2: StudentService.printStudents(); break;
                 case 3: StudentService.printDormCount(); break;
