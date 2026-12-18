@@ -1,7 +1,7 @@
 package recordstudent;
 
 public class StudentService {
-    public  static Student[] students;
+    public static Student[] students;
 
     static {
         students = new Student[]{
@@ -27,6 +27,17 @@ public class StudentService {
                 count++;
         System.out.println("\nВ общежитии нуждаются: " + count + " чел.");
     }
+
+    public static Student findBySurname(String surname) {
+        for (Student s : students) {
+            if (s.getSurname(). equalsIgnoreCase(surname)) {
+                return s;
+            }
+        }
+        return null;
+    }
+
+
 
     public static void printFrenchFromTechnikum() {
         System.out.println("\nИзучали французский язык в техникуме:");
