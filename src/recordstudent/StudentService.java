@@ -1,7 +1,7 @@
 package recordstudent;
 
 public class StudentService {
-    public  static Student[] students;
+    public static Student[] students;
 
     static {
         students = new Student[]{
@@ -68,6 +68,7 @@ public class StudentService {
             students[i] = new Student();
         }
     }
+
     public static boolean removeBySurname(String surname) {
         for (int i = 0; i < students.length; i++) {
             if (students[i].getSurname().equalsIgnoreCase(surname)) {
@@ -87,4 +88,15 @@ public class StudentService {
     public static int count() {
         return students.length;
     }
+
+    public static Student searchBySurname(String surname) {
+        System.out.println("Поиск студента: " + surname);
+        for (int i = 0; i < students.length; i++) {
+            if (students[i].getSurname().equals(surname)) {
+                return students[i];
+            }
+        }
+        return null;
+    }
 }
+
